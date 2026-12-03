@@ -1,7 +1,5 @@
 <!-- markdownlint-disable MD033 MD041 -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Honk&size=30&duration=4000&pause=800&color=028A3A&center=true&vCenter=true&random=true&width=500&lines=Welcome+to+my+GitHub+Profile;Always+striving+to+learn+new+things" alt="Typing SVG" />
-</p>
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Londrina+Solid&weight=900&duration=3000&pause=500&color=F72828&center=true&vCenter=true&width=435&lines=We+have+nothing+to+lose+but+our+chains.;We+have+a+world+to+win.)](https://git.io/typing-svg)
 <div align="center">
   <h2>:leaves: About me</h2>
   <p>I'm a Web Development student still quite new to programming, currently doing an internship in a software house</p>
