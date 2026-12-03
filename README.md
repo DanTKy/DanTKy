@@ -27,11 +27,6 @@
       <td style="border: none;"><img  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DanTKy&theme=vision_friendly_dark" alt="Danytrk99's GitHub Stats"/></td>
     </tr>
   </table>
-  <table align="center" width="100%" height="100%" style="border: none;">
-    <tr style="border: none;">
-      <td style="border: none;"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=danieletrk99&theme=midnight-purple&show_icons=true&hide_border=true&layout=compact" alt="lang stats"/></td>
-      <td style="border: none;"><img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=DanTKy&theme=midnight_purple&utcOffset=1" alt="lang stats"/></td>  
-    </tr>
-  </table>
 </div>
 <!-- markdownlint-enable MD033  -->
+<div align="center"><a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=DanTKy&theme=gruvbox&timezone=%2B1&date_format=j%20M%5B%20Y%5D&exclude_days=Sun%2CSat&card_width=500&card_height=200" alt="GitHub Streak" /></a></div>
