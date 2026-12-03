@@ -1,17 +1,18 @@
 <!-- markdownlint-disable MD033 MD041 -->
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Londrina+Solid&weight=900&size=50&duration=3000&pause=500&color=F72828&center=true&vCenter=true&width=1200&height=100&lines=We+have+nothing+to+lose+but+our+chains.;We+have+a+world+to+win!+%E2%9C%8A)](https://git.io/typing-svg)
+
 <div align="center">
   <h2>:leaves: About me</h2>
-  <p>I'm a Web Development student still quite new to programming, currently doing an internship in a software house</p>
-  <p>:milky_way: I'm always trying to improve myself through learning and helping other people, I'm also a metalhead and always enjoy talking music and philosophy in all its forms</p>
+  <p>Web developer currently employed @Kymos SRL S.B.</p>
+  <p>:milky_way: Trying to navigate through life while learning and helping other people. Metalhead and philosophy enjoyer 🤘</p>
 </div>
 
 <div align="center">
-  <h2>:hash:Programming languages and Frameworks</h2>
+  <h2>:hash: Programming languages and Frameworks</h2>
+  <img src="https://img.shields.io/badge/jQuery-0769AD?logo=jquery&logoColor=fff" alt="JQuery">
+  <img src="https://img.shields.io/badge/Angular-%23DD0031.svg?logo=angular&logoColor=white" alt="Angular">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white" alt="NodeJs">
-  <img src="https://img.shields.io/badge/Angular-%23DD0031.svg?logo=angular&logoColor=white" alt="Angular"><br>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000" alt="JavaScript"><br>
   <img src="https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white" alt="CSharp">
   <img src="https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=fff" alt="DotNet">
   <img src="https://custom-icon-badges.demolab.com/badge/Microsoft%20Azure-0089D6?logo=msazure&logoColor=white" alt="Azure">
