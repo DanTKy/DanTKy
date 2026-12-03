@@ -1,5 +1,5 @@
 <!-- markdownlint-disable MD033 MD041 -->
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Londrina+Solid&weight=900&duration=3000&pause=500&color=F72828&center=true&vCenter=true&width=435&lines=We+have+nothing+to+lose+but+our+chains.;We+have+a+world+to+win.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Londrina+Solid&weight=900&size=50&duration=3000&pause=500&color=F72828&center=true&vCenter=true&width=1200&height=100&lines=We+have+nothing+to+lose+but+our+chains.;We+have+a+world+to+win!+%E2%9C%8A)](https://git.io/typing-svg)
 <div align="center">
   <h2>:leaves: About me</h2>
   <p>I'm a Web Development student still quite new to programming, currently doing an internship in a software house</p>
